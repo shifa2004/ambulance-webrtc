@@ -62,9 +62,9 @@
        });
    });
 
-   server.listen(PORT, () => {
-       console.log(`Server running on http://localhost:${PORT}`);
-       console.log(`Access Drone Simulator at http://localhost:${PORT}/drone.html`);
-       console.log(`Access Doctor Interface at http://localhost:${PORT}/doctor.html`);
-   });
-   
+   server.listen(PORT, '0.0.0.0', () => {
+    console.log(`Server running on port: ${PORT}`);
+    console.log(`Drone interface: https://trigunrobotics.com/smarthealth/drone.html`);
+    console.log(`Doctor interface: https://trigunrobotics.com/smarthealth/doctor.html`);
+    console.log(`Main interface: https://trigunrobotics.com/smarthealth/`);
+});
